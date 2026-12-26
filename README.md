@@ -9,7 +9,6 @@
 - `exception_log.xlsx`: rule counts, exception log, record-level changes
 - `privacy_checklist.md`
 
-The raw file is deliberately not included: it holds pincodes and identifying notes. To rerun, place it in `data/`.
 
 ## Method
 Read everything as text, remove duplicates, validate, convert units by written rules, blank impossible values, then drop or generalise identifying fields. No clinical value was filled by guessing. `dq_flags` marks rows needing care.
